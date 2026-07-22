@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <section class="container">
+        <div class="calc"> <p id="inserir">0</p></div>
+
+         <nav class="op">
+            <button onclick="limpar()">AC</button>
+            <button onclick="inserir('+')">+</button>
+            <button onclick="inserir('-')">-</button>
+            <button onclick="inserir('*')">*</button>
+            <button onclick="inserir('/')">/</button>
+            <button onclick="calculo()">=</button>
+        </nav>
+
+        <nav class="but">
+        <button onclick="inserir('0')" class="bot">0</button>
+        <button onclick="inserir('1')" class="bot">1</button>
+        <button onclick="inserir('2')" class="bot">2</button>
+        <button onclick="inserir('3')" class="bot">3</button>
+        <button onclick="inserir('4')" class="bot">4</button>
+        <button onclick="inserir('5')" class="bot">5</button>
+        <button onclick="inserir('6')" class="bot">6</button>
+        <button onclick="inserir('7')" class="bot">7</button>
+        <button onclick="inserir('8')" class="bot">8</button>
+        <button onclick="inserir('9')" class="bot">9</button>
+        </nav>
+    </section>
+
+    <script>
+        let conta = "";
+
+        function inserir(valor){
+            conta += valor;
+
+            document.getElementById("inserir").textContent = conta;
+        }
+
+        function calculo(){
+            conta = eval(conta);
+
+            document.getElementById("inserir").textContent = conta;
+        }
+
+        function limpar(){
+            conta = "";
+            document.getElementById("inserir").textContent = 0;
+        }
+    </script>
+</body>
+</html>
