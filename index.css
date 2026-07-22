@@ -94,9 +94,10 @@ body{
 }
 
 @media(max-width: 480px){
-    .bot{
-        padding: 1rem;
-        font-size: 1rem;
+
+    .but .bot{
+        padding: 2rem;
+        font-size: 2rem;
     }
 
     .calc{
